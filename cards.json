@@ -1,7 +1,7 @@
 {
   "version": 1,
   "total": 36165,
-  "updated_at": "2026-11-29T11:18:18.446Z",
+  "updated_at": "2026-11-29T11:22:40.434Z",
   "cards": [
     {
       "shoob_id": "6a2106d526a22a3e2c1577b6",
@@ -1514407,7 +1514407,7 @@
         "file": "Sakura_Kinomoto;6;Cardcaptor_Sakura,Oirignal.gif",
         "name": "Sakura Kinomoto",
         "__v": 0,
-        "claim_count": 253,
+        "claim_count": 254,
         "has_webp": false,
         "id": "5d7577266f818277a57e56ad"
       }
@@ -1517323,7 +1517323,7 @@
         "file": "1596688798378.png",
         "name": "Silica",
         "__v": 0,
-        "claim_count": 774,
+        "claim_count": 775,
         "has_webp": false,
         "id": "5d7577176f818277a57e563e"
       }
@@ -1517447,7 +1517447,7 @@
         "file": "Houjou_Satoko;3;Higurashi_no_Naku_Koro_ni,Dark_Dress.png",
         "name": "Houjou Satoko",
         "__v": 0,
-        "claim_count": 780,
+        "claim_count": 781,
         "has_webp": false,
         "id": "5d7577176f818277a57e5634"
       }
@@ -1517478,7 +1517478,7 @@
         "file": "Guila;3;The_Seven_Deadly_Sins,Original.png",
         "name": "Guila",
         "__v": 0,
-        "claim_count": 816,
+        "claim_count": 817,
         "has_webp": false,
         "id": "5d7577176f818277a57e5633"
       }
@@ -1517819,7 +1517819,7 @@
         "file": "Shorter_Wong;3;Banana_Fish,Original.png",
         "name": "Shorter Wong",
         "__v": 0,
-        "claim_count": 781,
+        "claim_count": 782,
         "has_webp": false,
         "id": "5d7577176f818277a57e5624"
       }
@@ -1518221,7 +1518221,7 @@
         "file": "Kai_Yawara;3;Hitoribocchi,Original.png",
         "name": "Kai Yawara",
         "__v": 0,
-        "claim_count": 840,
+        "claim_count": 841,
         "has_webp": false,
         "id": "5d7577176f818277a57e5612"
       }
@@ -1519646,7 +1519646,7 @@
         "file": "Keroberos;2;Cardcaptor_Sakura,Original.png",
         "name": "Keroberos",
         "__v": 0,
-        "claim_count": 2676,
+        "claim_count": 2677,
         "has_webp": false,
         "id": "5d7576f86f818277a57e55da"
       }
@@ -1520295,7 +1520295,7 @@
         "file": "Howzer;1;The_Seven_Deadly_Sins,Original.png",
         "name": "Howzer",
         "__v": 0,
-        "claim_count": 7773,
+        "claim_count": 7774,
         "has_webp": false,
         "id": "5d7576456f818277a57e55c2"
       }
@@ -1520326,7 +1520326,7 @@
         "file": "Veronica_Liones;1;The_Seven_Deadly_Sins,Original.png",
         "name": "Veronica Liones",
         "__v": 0,
-        "claim_count": 9174,
+        "claim_count": 9175,
         "has_webp": false,
         "id": "5d7576456f818277a57e55c1"
       }
@@ -1521006,7 +1521006,7 @@
         "file": "Takashi_Matsubara;1;Re_Creators,Original.png",
         "name": "Takashi Matsubara",
         "__v": 0,
-        "claim_count": 8403,
+        "claim_count": 8404,
         "has_webp": false,
         "id": "5d7576456f818277a57e55a8"
       }
@@ -1522996,7 +1522996,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 301,
+        "claim_count": 302,
         "has_webp": false,
         "authors": [
           {
@@ -1525532,7 +1525532,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 281,
+        "claim_count": 282,
         "has_webp": false,
         "id": "5d575394c1fc102f955f9aa8"
       }
@@ -1527737,7 +1527737,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 837,
+        "claim_count": 838,
         "has_webp": false,
         "id": "5d57538dc1fc102f955f9a4b"
       }
@@ -1528635,7 +1528635,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 805,
+        "claim_count": 806,
         "has_webp": false,
         "id": "5d57538dc1fc102f955f9a1c"
       }
@@ -1529139,7 +1529139,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2641,
+        "claim_count": 2642,
         "has_webp": false,
         "id": "5d57536cc1fc102f955f9a09"
       }
@@ -1529244,7 +1529244,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2704,
+        "claim_count": 2705,
         "has_webp": false,
         "id": "5d57536cc1fc102f955f9a06"
       }
@@ -1530221,7 +1530221,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2675,
+        "claim_count": 2676,
         "has_webp": false,
         "id": "5d57536cc1fc102f955f99e8"
       }
@@ -1530500,7 +1530500,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2668,
+        "claim_count": 2669,
         "has_webp": false,
         "id": "5d57536cc1fc102f955f99e0"
       }
@@ -1530989,7 +1530989,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2765,
+        "claim_count": 2766,
         "has_webp": false,
         "id": "5d57536cc1fc102f955f99d1"
       }
@@ -1531858,7 +1531858,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2746,
+        "claim_count": 2747,
         "has_webp": false,
         "authors": [
           {
@@ -1532426,7 +1532426,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2715,
+        "claim_count": 2716,
         "has_webp": false,
         "id": "5d57536cc1fc102f955f99a5"
       }
@@ -1532958,7 +1532958,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 8994,
+        "claim_count": 8995,
         "has_webp": false,
         "id": "5d57522bc1fc102f955f9991"
       }
@@ -1533550,7 +1533550,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 8691,
+        "claim_count": 8692,
         "has_webp": false,
         "id": "5d57522ac1fc102f955f9980"
       }
@@ -1534038,7 +1534038,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 5828,
+        "claim_count": 5829,
         "has_webp": false,
         "id": "5d57522ac1fc102f955f9972"
       }
@@ -1534578,7 +1534578,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 8580,
+        "claim_count": 8581,
         "has_webp": false,
         "id": "5d57522ac1fc102f955f9963"
       }
@@ -1535880,7 +1535880,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 7667,
+        "claim_count": 7668,
         "has_webp": false,
         "id": "5d57522ac1fc102f955f993e"
       }
@@ -1536055,7 +1536055,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 8770,
+        "claim_count": 8771,
         "has_webp": false,
         "id": "5d57522ac1fc102f955f9938"
       }
@@ -1541825,7 +1541825,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 882,
+        "claim_count": 883,
         "has_webp": false,
         "id": "5d3111736b245e5b11e59cf1"
       }
@@ -1542603,7 +1542603,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2802,
+        "claim_count": 2803,
         "has_webp": false,
         "id": "5d31110a6b245e5b11e59cd2"
       }
@@ -1542708,7 +1542708,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2756,
+        "claim_count": 2757,
         "has_webp": false,
         "id": "5d31110a6b245e5b11e59ccf"
       }
@@ -1543303,7 +1543303,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2721,
+        "claim_count": 2722,
         "has_webp": false,
         "id": "5d31110a6b245e5b11e59cba"
       }
@@ -1543338,7 +1543338,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2799,
+        "claim_count": 2801,
         "has_webp": false,
         "id": "5d31110a6b245e5b11e59cb9"
       }
@@ -1544388,7 +1544388,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 9133,
+        "claim_count": 9134,
         "has_webp": false,
         "id": "5d310e8567ce5455eb52c940"
       }
@@ -1548659,7 +1548659,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2796,
+        "claim_count": 2797,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c3a8"
       }
@@ -1549676,7 +1549676,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2723,
+        "claim_count": 2724,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c38b"
       }
@@ -1549780,7 +1549780,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2793,
+        "claim_count": 2795,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c388"
       }
@@ -1549815,7 +1549815,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2839,
+        "claim_count": 2840,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c387"
       }
@@ -1550494,7 +1550494,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2884,
+        "claim_count": 2885,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c373"
       }
@@ -1551330,7 +1551330,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2852,
+        "claim_count": 2853,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c35c"
       }
@@ -1551653,7 +1551653,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2774,
+        "claim_count": 2775,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c353"
       }
@@ -1551759,7 +1551759,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2823,
+        "claim_count": 2824,
         "has_webp": false,
         "authors": [
           {
@@ -1551906,7 +1551906,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2740,
+        "claim_count": 2741,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c34c"
       }
@@ -1553193,7 +1553193,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2756,
+        "claim_count": 2757,
         "has_webp": false,
         "authors": [
           {
@@ -1554537,7 +1554537,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2771,
+        "claim_count": 2772,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c302"
       }
@@ -1554572,7 +1554572,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2761,
+        "claim_count": 2762,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c301"
       }
@@ -1554642,7 +1554642,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2813,
+        "claim_count": 2815,
         "has_webp": false,
         "authors": [
           {
@@ -1555293,7 +1555293,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 2673,
+        "claim_count": 2674,
         "has_webp": false,
         "id": "5d1e8300a5f79d12c938c2ee"
       }
@@ -1555624,7 +1555624,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 8930,
+        "claim_count": 8931,
         "has_webp": false,
         "id": "5d1e825ba5f79d12c938c2e1"
       }
@@ -1560265,7 +1560265,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 8964,
+        "claim_count": 8965,
         "has_webp": false,
         "id": "5d1e825ba5f79d12c938c25a"
       }
@@ -1560844,7 +1560844,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 9105,
+        "claim_count": 9106,
         "has_webp": false,
         "id": "5d1e825ba5f79d12c938c24a"
       }
@@ -1561421,7 +1561421,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 8755,
+        "claim_count": 8756,
         "has_webp": false,
         "id": "5d1e825ba5f79d12c938c239"
       }
@@ -1562821,7 +1562821,7 @@
         "ability_desc": "",
         "ability_gif": "",
         "ability_name": "",
-        "claim_count": 8730,
+        "claim_count": 8731,
         "has_webp": false,
         "id": "5d1e825ba5f79d12c938c212"
       }
