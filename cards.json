@@ -1,7 +1,7 @@
 {
   "version": 1,
   "total": 36180,
-  "updated_at": "2026-12-06T09:34:40.874Z",
+  "updated_at": "2026-12-13T15:08:40.928Z",
   "cards": [
     {
       "shoob_id": "6a2106d526a22a3e2c1577b6",
@@ -1585761,7 +1585761,40 @@
       "has_webp": false,
       "slug": "Lotus-Whomalt",
       "file_hash": "b3e485eaddf31b58fbaa1a640a599dabd71abd77b28adff4231e73b470d032d5.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf7ad",
+        "category": [
+          "Black Clover",
+          "Lotus Whomalt",
+          "Batch Release "
+        ],
+        "slug": "Lotus-Whomalt",
+        "slugged": "Lotus-Whomalt Black Clover Lotus Whomalt Batch Release  b3e485eaddf31b58fbaa1a640a599dabd71abd77b28adff4231e73b470d032d5.png t3",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 1,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "3",
+        "name": "Lotus Whomalt",
+        "file": "b3e485eaddf31b58fbaa1a640a599dabd71abd77b28adff4231e73b470d032d5.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf7ae",
+            "name": "dirawho_",
+            "link": "https://shoob.gg/user/1162010379904356352",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf7ad"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf7aa",
@@ -1585774,7 +1585807,40 @@
       "has_webp": false,
       "slug": "Zenon-Zogratis",
       "file_hash": "7a828420a5dcd788dd4650031d8342796f49adcab2ab7bc64443c47b9531beaa.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf7aa",
+        "category": [
+          "Black Clover",
+          "Zenon Zogratis",
+          "Batch Release "
+        ],
+        "slug": "Zenon-Zogratis",
+        "slugged": "Zenon-Zogratis Black Clover Zenon Zogratis Batch Release  7a828420a5dcd788dd4650031d8342796f49adcab2ab7bc64443c47b9531beaa.png t3",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 0,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "3",
+        "name": "Zenon Zogratis",
+        "file": "7a828420a5dcd788dd4650031d8342796f49adcab2ab7bc64443c47b9531beaa.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf7ab",
+            "name": "dirawho_",
+            "link": "https://shoob.gg/user/1162010379904356352",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf7aa"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf7a7",
@@ -1585787,7 +1585853,40 @@
       "has_webp": false,
       "slug": "Sekke-Bronzazza",
       "file_hash": "1e6a66e72ab0e2a3ab180f09a333c47bcbd34b0c47b8b0f23f839b0c6f6702fb.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf7a7",
+        "category": [
+          "Black Clover",
+          "Sekke Bronzazza",
+          "Batch Release "
+        ],
+        "slug": "Sekke-Bronzazza",
+        "slugged": "Sekke-Bronzazza Black Clover Sekke Bronzazza Batch Release  1e6a66e72ab0e2a3ab180f09a333c47bcbd34b0c47b8b0f23f839b0c6f6702fb.png t3",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 1,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "3",
+        "name": "Sekke Bronzazza",
+        "file": "1e6a66e72ab0e2a3ab180f09a333c47bcbd34b0c47b8b0f23f839b0c6f6702fb.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf7a8",
+            "name": "dirawho_",
+            "link": "https://shoob.gg/user/1162010379904356352",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf7a7"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf7a4",
@@ -1585800,7 +1585899,40 @@
       "has_webp": false,
       "slug": "Damnatio-Kira",
       "file_hash": "122ba71f3f9ad15d383b2ca53f8bb1bb764ca14c4c7dfa5836366c7f67c10c5a.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf7a4",
+        "category": [
+          "Black Clover",
+          "Damnatio Kira",
+          "Batch Release "
+        ],
+        "slug": "Damnatio-Kira",
+        "slugged": "Damnatio-Kira Black Clover Damnatio Kira Batch Release  122ba71f3f9ad15d383b2ca53f8bb1bb764ca14c4c7dfa5836366c7f67c10c5a.png t3",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 2,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "3",
+        "name": "Damnatio Kira",
+        "file": "122ba71f3f9ad15d383b2ca53f8bb1bb764ca14c4c7dfa5836366c7f67c10c5a.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf7a5",
+            "name": "dirawho_",
+            "link": "https://shoob.gg/user/1162010379904356352",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf7a4"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf7a1",
@@ -1585813,7 +1585945,40 @@
       "has_webp": false,
       "slug": "Dante-Zogratis",
       "file_hash": "22b5e14d438915c20f52078c43c6d70d9d14f2f05fa7ae279debc06c5948f363.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf7a1",
+        "category": [
+          "Black Clover",
+          "Dante Zogratis",
+          "Batch Release "
+        ],
+        "slug": "Dante-Zogratis",
+        "slugged": "Dante-Zogratis Black Clover Dante Zogratis Batch Release  22b5e14d438915c20f52078c43c6d70d9d14f2f05fa7ae279debc06c5948f363.png t3",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 0,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "3",
+        "name": "Dante Zogratis",
+        "file": "22b5e14d438915c20f52078c43c6d70d9d14f2f05fa7ae279debc06c5948f363.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf7a2",
+            "name": "dirawho_",
+            "link": "https://shoob.gg/user/1162010379904356352",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf7a1"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf79e",
@@ -1585826,7 +1585991,40 @@
       "has_webp": false,
       "slug": "Sylph",
       "file_hash": "1dc11a8049cda63780b3f098941d45595429f270f422d53852d50239a562b17b.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf79e",
+        "category": [
+          "Black Clover",
+          "Sylph",
+          "Batch Release "
+        ],
+        "slug": "Sylph",
+        "slugged": "Sylph Black Clover Sylph Batch Release  1dc11a8049cda63780b3f098941d45595429f270f422d53852d50239a562b17b.png t3",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 0,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "3",
+        "name": "Sylph",
+        "file": "1dc11a8049cda63780b3f098941d45595429f270f422d53852d50239a562b17b.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf79f",
+            "name": "dirawho_",
+            "link": "https://shoob.gg/user/1162010379904356352",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf79e"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf79b",
@@ -1585839,7 +1586037,40 @@
       "has_webp": false,
       "slug": "Kirsch-Vermillion",
       "file_hash": "692f8a10f14d9399d6dd6f61cada627ffd84d952c045abe9468da7129b73e2d3.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf79b",
+        "category": [
+          "Black Clover",
+          "Kirsch Vermillion",
+          "Batch Release "
+        ],
+        "slug": "Kirsch-Vermillion",
+        "slugged": "Kirsch-Vermillion Black Clover Kirsch Vermillion Batch Release  692f8a10f14d9399d6dd6f61cada627ffd84d952c045abe9468da7129b73e2d3.png t3",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 0,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "3",
+        "name": "Kirsch Vermillion",
+        "file": "692f8a10f14d9399d6dd6f61cada627ffd84d952c045abe9468da7129b73e2d3.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf79c",
+            "name": "dirawho_",
+            "link": "https://shoob.gg/user/1162010379904356352",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf79b"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf798",
@@ -1585852,7 +1586083,40 @@
       "has_webp": false,
       "slug": "Mizuki-Mukabayashi",
       "file_hash": "880be2d66e9e7a287b4ae24ac1b4dd88583a22bc3a580dfd50b59a53426703d4.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf798",
+        "category": [
+          "Yowayowa Sensei",
+          "Mizuki Mukabayashi",
+          "Batch Release "
+        ],
+        "slug": "Mizuki-Mukabayashi",
+        "slugged": "Mizuki-Mukabayashi Yowayowa Sensei Mizuki Mukabayashi Batch Release  880be2d66e9e7a287b4ae24ac1b4dd88583a22bc3a580dfd50b59a53426703d4.png t1",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 0,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "1",
+        "name": "Mizuki Mukabayashi",
+        "file": "880be2d66e9e7a287b4ae24ac1b4dd88583a22bc3a580dfd50b59a53426703d4.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf799",
+            "name": "momorenbosas",
+            "link": "https://shoob.gg/user/700237303758454784",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf798"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf795",
@@ -1585865,7 +1586129,40 @@
       "has_webp": false,
       "slug": "Sally",
       "file_hash": "86d8f4a2be778d1585883b1be5c70b2256c860b6532084bd0b97477c1f5f442c.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf795",
+        "category": [
+          "Black Clover",
+          "Sally",
+          "Batch Release "
+        ],
+        "slug": "Sally",
+        "slugged": "Sally Black Clover Sally Batch Release  86d8f4a2be778d1585883b1be5c70b2256c860b6532084bd0b97477c1f5f442c.png t3",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 0,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "3",
+        "name": "Sally",
+        "file": "86d8f4a2be778d1585883b1be5c70b2256c860b6532084bd0b97477c1f5f442c.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf796",
+            "name": "dirawho_",
+            "link": "https://shoob.gg/user/1162010379904356352",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf795"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf792",
@@ -1585878,7 +1586175,40 @@
       "has_webp": false,
       "slug": "Akemi-Abikura",
       "file_hash": "e4f76077e38a6854151e3ba1b2a7afc5c872200fa679938a08333c3d51c7c056.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf792",
+        "category": [
+          "Yowayowa Sensei",
+          "Akemi Abikura",
+          "Batch Release "
+        ],
+        "slug": "Akemi-Abikura",
+        "slugged": "Akemi-Abikura Yowayowa Sensei Akemi Abikura Batch Release  e4f76077e38a6854151e3ba1b2a7afc5c872200fa679938a08333c3d51c7c056.png t1",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 0,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "1",
+        "name": "Akemi Abikura",
+        "file": "e4f76077e38a6854151e3ba1b2a7afc5c872200fa679938a08333c3d51c7c056.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf793",
+            "name": "momorenbosas",
+            "link": "https://shoob.gg/user/700237303758454784",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf792"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf78f",
@@ -1585891,7 +1586221,40 @@
       "has_webp": false,
       "slug": "Sol-Marron",
       "file_hash": "be448adf79048a3edc46f611ef24244564fda943be98ae38f5c08cd042c7ec82.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf78f",
+        "category": [
+          "Black Clover",
+          "Sol Marron",
+          "Batch Release "
+        ],
+        "slug": "Sol-Marron",
+        "slugged": "Sol-Marron Black Clover Sol Marron Batch Release  be448adf79048a3edc46f611ef24244564fda943be98ae38f5c08cd042c7ec82.png t3",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 0,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "3",
+        "name": "Sol Marron",
+        "file": "be448adf79048a3edc46f611ef24244564fda943be98ae38f5c08cd042c7ec82.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf790",
+            "name": "dirawho_",
+            "link": "https://shoob.gg/user/1162010379904356352",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf78f"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf78c",
@@ -1585904,7 +1586267,41 @@
       "has_webp": false,
       "slug": "Aishia",
       "file_hash": "b511726cb4bc590ac5fe0dc867859b49123c7e3fdbbef717484881677c89aa03.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf78c",
+        "category": [
+          "Spirit Chronicles",
+          "Aishia",
+          "Original",
+          "Batch Release "
+        ],
+        "slug": "Aishia",
+        "slugged": "Aishia Spirit Chronicles Aishia Original Batch Release  b511726cb4bc590ac5fe0dc867859b49123c7e3fdbbef717484881677c89aa03.png t5",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 0,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "5",
+        "name": "Aishia",
+        "file": "b511726cb4bc590ac5fe0dc867859b49123c7e3fdbbef717484881677c89aa03.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf78d",
+            "name": "forevercameo",
+            "link": "https://shoob.gg/user/816324637028909087",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf78c"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf789",
@@ -1585917,7 +1586314,40 @@
       "has_webp": false,
       "slug": "Akihito-Abikura",
       "file_hash": "7d0d113b067cc011f3ede2e7cdc24931ebdeffcc341c370234141d687df73f79.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf789",
+        "category": [
+          "Yowayowa Sensei",
+          "Akihito Abikura",
+          "Batch Release "
+        ],
+        "slug": "Akihito-Abikura",
+        "slugged": "Akihito-Abikura Yowayowa Sensei Akihito Abikura Batch Release  7d0d113b067cc011f3ede2e7cdc24931ebdeffcc341c370234141d687df73f79.png t1",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 1,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "1",
+        "name": "Akihito Abikura",
+        "file": "7d0d113b067cc011f3ede2e7cdc24931ebdeffcc341c370234141d687df73f79.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf78a",
+            "name": "momorenbosas",
+            "link": "https://shoob.gg/user/700237303758454784",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf789"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf786",
@@ -1585930,7 +1586360,40 @@
       "has_webp": false,
       "slug": "Kurumi-Fukuga",
       "file_hash": "9b9272550b3fbd8383bf3725a933762e380803ce1b92db96aebabbd354a8a88c.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf786",
+        "category": [
+          "FX Fighter Kurumi-chan",
+          "Kurumi Fukuga",
+          "Batch Release "
+        ],
+        "slug": "Kurumi-Fukuga",
+        "slugged": "Kurumi-Fukuga FX Fighter Kurumi-chan Kurumi Fukuga Batch Release  9b9272550b3fbd8383bf3725a933762e380803ce1b92db96aebabbd354a8a88c.png t1",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 1,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "1",
+        "name": "Kurumi Fukuga",
+        "file": "9b9272550b3fbd8383bf3725a933762e380803ce1b92db96aebabbd354a8a88c.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf787",
+            "name": "momorenbosas",
+            "link": "https://shoob.gg/user/700237303758454784",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf786"
+      }
     },
     {
       "shoob_id": "6b0e0e0086b8850013fdf782",
@@ -1585943,7 +1586406,40 @@
       "has_webp": false,
       "slug": "Yuuki-Yukishita",
       "file_hash": "7b851833f51baf15791fbd8ffe66d7293d8435255e83e2585edbd54b1d2e0002.png",
-      "scraped_at": 1796549680
+      "scraped_at": 1796549680,
+      "raw": {
+        "_id": "6b0e0e0086b8850013fdf782",
+        "category": [
+          "Yowayowa Sensei",
+          "Yuuki Yukishita",
+          "Batch Release "
+        ],
+        "slug": "Yuuki-Yukishita",
+        "slugged": "Yuuki-Yukishita Yowayowa Sensei Yuuki Yukishita Batch Release  7b851833f51baf15791fbd8ffe66d7293d8435255e83e2585edbd54b1d2e0002.png t1",
+        "patched": false,
+        "ability": false,
+        "ability_name": " ",
+        "ability_desc": " ",
+        "ability_gif": " ",
+        "claim_count": 0,
+        "has_webp": false,
+        "attributes": [],
+        "tier": "1",
+        "name": "Yuuki Yukishita",
+        "file": "7b851833f51baf15791fbd8ffe66d7293d8435255e83e2585edbd54b1d2e0002.png",
+        "authors": [
+          {
+            "_id": "6b0e0e0086b8850013fdf783",
+            "name": "momorenbosas",
+            "link": "https://shoob.gg/user/700237303758454784",
+            "type": "maker"
+          }
+        ],
+        "server_id": null,
+        "partners": [],
+        "__v": 0,
+        "id": "6b0e0e0086b8850013fdf782"
+      }
     }
   ]
 }
